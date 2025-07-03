@@ -1,0 +1,5 @@
+const readlineSync=require('readline-sync');
+let question=readlineSync.question("What is your first and last name?");
+let index=readlineSync.question("Input a number between 1-10:");
+let char=question[index];
+console.log("The index character is: " + char);

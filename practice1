@@ -1,0 +1,18 @@
+const readline=require('readline-sync');
+let name=readline.question("What is your name?");
+console.log("Hello, " + name + "!");
+let question1=readline.question("Question 1: What is a modulus? A: The quotient.\
+     B: The remainder after dividing. C. The sum of two numbers.\
+      D. None of the above.");
+console.log(question1);
+let question2=readline.question("Question 2: If a number divided by 2 has a remainder of 0, then it is:\
+    A. Even  B. Odd  ");
+console.log(question2);
+let question3=readline.question("Question 3: What command do we use to create a variable that cannot change value?");
+console.log(question3);
+let question4=Number(readline.question("Question 4: What is the output of this equation?: 10%3: "));
+console.log(question4);
+let question5=readline.question("Question 5: What is used to store and organize ordered lists of data in JavaScript?:\
+     A. Boolean B. Array C. BigInt D. None of the above");
+console.log(question5);
+
