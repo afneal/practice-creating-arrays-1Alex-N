@@ -1,0 +1,11 @@
+let groceryItems = ["banana", "bread", "milk", "cheese", "beef"];
+let itemPrices = [1.08, 2.50, 4.50, 3.10, 5.95]
+
+console.log(groceryItems);
+console.log(itemPrices);
+
+let selectGroceryItems = groceryItems.slice(0,3);
+let selectItemPrices = itemPrices.slice(1,3);
+
+console.log(selectGroceryItems);
+console.log(selectItemPrices);
